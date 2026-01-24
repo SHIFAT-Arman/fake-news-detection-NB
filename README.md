@@ -1,12 +1,13 @@
-# Documentation
+# Fake News Detection using Naive Bayes
 
 ---
-Make a copy and edit
+[![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?logo=googlecolab&logoColor=fff)](https://colab.research.google.com/drive/1DluQoR_njGl2tf5zHSYNDzNGhA9XG8Ey) [![Built with spaCy](https://img.shields.io/badge/built%20with-spaCy-09a3d5.svg?style=flat-square)](https://spacy.io) [![Scikit-learn](https://img.shields.io/badge/-scikit--learn-%23F7931E?logo=scikit-learn&logoColor=white)](#) ![NLTK](https://img.shields.io/badge/NLTK-3776AB?style=flat&logo=nltk&logoColor=white)
 
-File > Save a copy in drive
+
+
+[![Static Badge](https://img.shields.io/badge/nbsanity-static_ipynb-green?style=flat&logoColor=%23ffffff&labelColor=%23008000)](https://nbsanity.com/SHIFAT-Arman/fake-news-detection-NB/blob/main/NLP_Project_Fake_news_detection.ipynb)
 
 ---
-
 ## Dataset
 
 [fake-and-real-news-dataset](https://www.kaggle.com/datasets/clmentbisaillon/fake-and-real-news-dataset/data)
